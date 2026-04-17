@@ -1,23 +1,31 @@
-# Gradle
+# Build artifacts (excluir)
 build/
+target/
 .gradle/
-gradle/
-gradlew
-gradlew.bat
-*.gradle
+*.log
 
-# IDEs
+# IDE artifacts (excluir)
 .idea/
 .vscode/
 *.iml
 *.iws
 *.ipr
+
+# Editor artifacts (excluir)
 *.swp
 *.swo
 *~
 
-# OS
+# OS artifacts (excluir)
 .DS_Store
+
+# NOTE: Los siguientes archivos ESTÁN INCLUIDOS en el repositorio
+# porque son necesarios para ejecutar el proyecto en cualquier IDE:
+# - gradle/wrapper/gradle-wrapper.jar
+# - gradle/wrapper/gradle-wrapper.properties
+# - gradlew
+# - gradlew.bat
+# - settings.gradle
 Thumbs.db
 .env
 .env.local
