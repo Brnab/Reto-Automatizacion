@@ -1,0 +1,7 @@
+rootProject.name = 'reto-karate'
+rootProject.description = 'Apache Karate API Testing - DemoBlaze Authentication'
+
+// Configuración para IntelliJ IDEA y otros IDEs
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+}
